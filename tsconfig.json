@@ -5,8 +5,7 @@
     "module": "ESNext",
     "lib": ["ESNext", "DOM", "DOM.Iterable"],
     "skipLibCheck": true,
-    "incremental": true,
-    "types": ["next", "node"], 
+    "incremental": true, 
     "jsx": "react-jsx",
     "paths": {
       "@/*": ["./src/*"]
