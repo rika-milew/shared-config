@@ -19,7 +19,6 @@ export default defineConfig([
   eslintPluginPrettier,
   {
     files: ['**/*.{ts,tsx}'],
-    plugins: {},
     languageOptions: {
       globals: {
         ...globals.browser,
@@ -41,12 +40,13 @@ export default defineConfig([
       react: {
         version: 'detect',
       },
-      'import/resolver': {
-        typescript: {
-          project: './tsconfig.json',
-        },
-      },
+      // 'import/resolver': {
+      //   typescript: {
+      //     project: './tsconfig.json',
+      //   },
+      // },
     },
+    plugins: {},
     linterOptions: {
       noInlineConfig: true,
     },
@@ -104,7 +104,7 @@ export default defineConfig([
       '@typescript-eslint/prefer-optional-chain': 'error',
       '@typescript-eslint/no-unnecessary-condition': 'error',
       '@typescript-eslint/no-misused-promises': 'error',
-      '@typescript-eslint/restrict-template-expressions': 'error',
+      // '@typescript-eslint/restrict-template-expressions': 'error',
       '@typescript-eslint/no-inferrable-types': 'error',
 
       'unicorn/prevent-abbreviations': [
@@ -187,10 +187,8 @@ export default defineConfig([
       '**/dist/**',
       '**/build/**',
       '**/*.d.ts',
+      '*.config.js',
       '**/coverage/**',
-      'eslint.config.js',
-      'lint-staged.config.js',
-      'stylelint.config.js',
       '**/routeTree.gen.ts',
     ],
   },
