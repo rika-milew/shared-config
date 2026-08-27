@@ -1,13 +1,19 @@
-import createNextIntlPlugin from 'next-intl/plugin';
 import type { NextConfig } from 'next';
 
-const nextConfig: NextConfig = {
-  experimental: {
-    optimizePackageImports: ['@chakra-ui/react'],
-    authInterrupts: true,
-  },
-};
+const nextConfig: NextConfig = {};
 
-const withNextIntl = createNextIntlPlugin('./src/i18n/request.ts');
+export default nextConfig;
 
-export default withNextIntl(nextConfig);
+// import createNextIntlPlugin from 'next-intl/plugin';
+// import type { NextConfig } from 'next';
+
+// const nextConfig: NextConfig = {
+//   experimental: {
+//     optimizePackageImports: ['@chakra-ui/react'],
+//     authInterrupts: true,
+//   },
+// };
+
+// const withNextIntl = createNextIntlPlugin('./src/i18n/request.ts');
+
+// export default withNextIntl(nextConfig);
