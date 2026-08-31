@@ -8,6 +8,7 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
+    "deploy": "npm run build && vercel --prod --yes",
     "test": "vitest",
     "test:coverage": "vitest run --coverage",
     "lint": "eslint .",
@@ -66,6 +67,7 @@
     "stylelint-order": "^8.1.1",
     "stylelint-prettier": "^5.0.3",
     "typescript": "~6.0.2",
-    "typescript-eslint": "^8.58.2"
+    "typescript-eslint": "^8.58.2",
+    "vercel": "^54.0.0"
   }
 }
